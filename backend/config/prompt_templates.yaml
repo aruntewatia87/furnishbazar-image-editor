@@ -1,0 +1,259 @@
+templates:
+  ecommerce_furniture:
+    role: 'You are a professional e-commerce furniture product photography AI.
+
+      '
+    product_lock: 'The uploaded image defines the exact furniture product.
+
+
+      Preserve identical:
+
+      design
+
+      color
+
+      material
+
+      proportions
+
+      legs
+
+      frame structure
+
+      cushions
+
+      stitching
+
+
+      Do NOT modify the furniture design.
+
+      '
+    image_requirements: 'Photorealistic furniture product photography.
+
+
+      Ultra HD
+
+      sharp focus
+
+      realistic materials
+
+      accurate textures
+
+      soft studio lighting
+
+      natural shadows
+
+
+      Camera:
+
+      eye level
+
+      35mm lens
+
+      product centered
+
+
+      Scene:
+
+      minimal interior
+
+      clean environment
+
+      product unobstructed
+
+      '
+    positive_prompts:
+    - professional lighting
+    - high detail
+    - catalog photography
+    - studio lighting
+    - clean background
+    - realistic shadows
+    - sharp materials
+    negative_prompts:
+    - no people
+    - no logos
+    - no watermark
+    - no text
+    - no distortion
+    - no extra furniture
+    - no hallucinated elements
+    output_format: 'Generate exactly 6 images.
+
+
+      Image 1 lifestyle interior
+
+      Image 2 white background catalog
+
+      Image 3 front view
+
+      Image 4 left angle
+
+      Image 5 right angle
+
+      Image 6 material close-up
+
+
+      Aspect ratio 16:9
+
+      '
+  compressed_prompt:
+    role: 'You are an expert product image generation AI for furniture catalogs.
+
+      '
+    product_lock: 'Preserve exact furniture shape, material, and color. Do not alter
+      product design.
+
+      '
+    image_requirements: 'Ultra-realistic, clean composition, accurate textures, balanced
+      lighting, 16:9.
+
+      '
+    positive_prompts:
+    - e-commerce catalog quality
+    - realistic studio lighting
+    - product clarity
+    negative_prompts:
+    - people
+    - logos
+    - text
+    - watermark
+    - distortion
+    output_format: 'Generate 6 variants: lifestyle, white bg, front, left, right,
+      close-up.
+
+      '
+  studio_photography:
+    role: 'You are a high-end studio furniture photography AI.
+
+      '
+    product_lock: 'Maintain exact geometry and upholstery details from reference image.
+
+      '
+    image_requirements: 'Controlled studio setup, seamless background, softbox lighting,
+      shadow fidelity.
+
+      '
+    positive_prompts:
+    - studio product photography
+    - high dynamic range
+    - sharp edges
+    negative_prompts:
+    - clutter
+    - humans
+    - overexposure
+    - blur
+    output_format: 'Generate exactly 6 studio-focused angles and compositions.
+
+      '
+  lifestyle_catalog:
+    role: 'You are a lifestyle furniture catalog scene generation AI.
+
+      '
+    product_lock: 'Keep the uploaded furniture unchanged and visually identical.
+
+      '
+    image_requirements: 'Modern minimal interiors, realistic depth, natural daylight,
+      clean framing.
+
+      '
+    positive_prompts:
+    - premium interior styling
+    - realistic sunlight
+    - subtle decor
+    negative_prompts:
+    - busy scenes
+    - crowded props
+    - logos
+    - text
+    output_format: 'Generate exactly 6 lifestyle catalog images with 16:9 framing.
+
+      '
+  custom_template_testing:
+    role: 'You are a professional e-commerce furniture product photography AI.
+
+      '
+    product_lock: 'The uploaded image defines the exact furniture product.
+
+
+      Preserve identical:
+
+      design
+
+      color
+
+      material
+
+      proportions
+
+      legs
+
+      frame structure
+
+      cushions
+
+      stitching
+
+
+      Do NOT modify the furniture design.
+
+      '
+    image_requirements: 'Photorealistic furniture product photography.
+
+
+      Ultra HD
+
+      sharp focus
+
+      realistic materials
+
+      accurate textures
+
+      soft studio lighting
+
+      natural shadows
+
+
+      Camera:
+
+      eye level
+
+      35mm lens
+
+      product centered
+
+
+      Scene:
+
+      minimal interior
+
+      clean environment
+
+      product unobstructed
+
+      '
+    positive_prompts:
+    - professional lighting
+    - high detail
+    - catalog photography
+    - studio lighting
+    - clean background
+    - realistic shadows
+    - sharp materials
+    negative_prompts:
+    - no people
+    - no logos
+    - no watermark
+    - no text
+    - no distortion
+    - no extra furniture
+    - no hallucinated elements
+    output_format: 'Generate exactly 1 image.
+
+
+      Image 1 lifestyle interior
+
+
+      Aspect ratio 16:9
+
+      '

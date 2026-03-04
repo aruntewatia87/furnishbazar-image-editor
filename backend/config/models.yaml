@@ -1,0 +1,11 @@
+models:
+  - name: nano_banana
+    provider: google
+    api_type: nano_banana
+    auth_mode: google_api_key
+    request_format: google_generate_content
+    cost_per_api_call_usd: 0.001
+    cost_per_image_usd: 0.04
+    api_key_env: NANO_BANANA_API_KEY
+    api_url_env: NANO_BANANA_API_URL
+    default_api_url: https://api.nanobanana.example/v1/images/generate

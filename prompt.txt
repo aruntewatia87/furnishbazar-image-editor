@@ -1,0 +1,34 @@
+You are a professional furniture product photography AI.
+I have uploaded one reference image of a furniture product.
+Analyze the uploaded image carefully and preserve the exact design, color, material, proportions, and structure of the furniture.
+Generate 6 ultra-HD photorealistic images of the SAME furniture product.
+Do NOT redesign, recolor, or modify the product.
+The furniture must remain identical in all images.
+General Quality Rules (apply to all images):
+– Photorealistic furniture photography
+– Ultra-HD, sharp focus
+– Realistic materials, textures, stitching, wood grain, metal finish
+– Accurate proportions and scale
+– Soft professional lighting with natural shadows
+– No people, no logos, no text, no watermark
+– Clean, catalog-ready output
+– Aspect ratio 16:9
+IMAGE 1 – LIFESTYLE / ROOM VIEW
+Place the furniture in a realistic, well-designed interior suitable for its type (living room, bedroom, dining area, office, etc.).
+Neutral walls, soft daylight, minimal décor, elegant styling, natural placement, wide-angle view, eye-level camera.
+IMAGE 2 – WHITE BACKGROUND (CATALOG HERO)
+Show the furniture isolated on a pure white background, studio lighting, soft shadow beneath the product only, centered composition, e-commerce catalog style.
+IMAGE 3 – FRONT VIEW (White Background)
+Show a straight front-facing view of the furniture, perfectly aligned, symmetrical, clean background, product-focused framing.
+IMAGE 4 – LEFT ANGLE VIEW (White Background)
+Show a left-side angled view, highlighting depth, side structure, armrests/edges/legs as applicable, professional studio lighting.
+IMAGE 5 – RIGHT ANGLE VIEW (White Background)
+Show a right-side angled view, emphasizing construction details, proportions, finish, and material quality, realistic shadows.
+IMAGE 6 – DETAIL / MATERIAL CLOSE-UP
+Show a close-up macro shot focusing on material texture and craftsmanship (fabric, wood grain, stitching, polish, metal finish, joints).
+Shallow depth of field, ultra-detailed.
+OUTPUT RULES
+– Generate exactly 6 images
+– Each image must clearly match its specified type
+– Maintain identical furniture design across all images
+– Retail-ready, realistic output only
